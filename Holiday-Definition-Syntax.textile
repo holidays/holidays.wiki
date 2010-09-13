@@ -1,3 +1,5 @@
+h1. Holiday Gem Definition Syntax
+
 All holidays are defined in YAML files in the @data/@ directory.  These  definition files have three main parts: *months*, *methods* and *tests*. Before you start, you may want to look some of the existing files at http://code.dunae.ca/svn/holidays/trunk/data.
 
 h3. Months
