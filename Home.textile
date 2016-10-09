@@ -1,1 +1,3 @@
-Welcome to the holidays wiki!
+For holiday definitions, see here: https://github.com/holidays/definitions
+
+For the ruby holidays gem, see here: https://github.com/holidays/holidays
